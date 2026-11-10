@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="JS activity-7 Products Catalog Display">
+    <meta name="keywords" content="JS, DOM, MATC, Products Catalog">
+    <title>Activity-7: Products Catalog Display</title>
+    <link rel="stylesheet" href="/Naunihal-Singh/activity-7/styles.css">
+</head>
+<body>
+    <h1>Activity-7 : Products Catalog Display</h1>
+    <div class="catalog-container">
+        <div class="controls-section">  
+            <div class="search-controls">
+                <h3>Search &amp; Filters</h3>
+                <input type="text"
+                id="search-input"
+                placeholder="Search Products...."
+                class="search-input"
+                />
+                <select id="categoryFilter" class="filter-select">
+                <option value="all">All Categories</option>
+                <option value="electronics">Electronics</option>
+                <option value="clothing">Clothing</option>
+                <option value="home">Home & Kitchen</option>
+            </select>
+            <button id="clearFiltersBtn" class="clear-btn">Clear Filters</button>
+            </div>
+            <div class="results-info">
+                <span id="resultsCount">Showing all products</span>
+            </div>
+        </div>
+    </div>
+    
+    <div id="product-grid" class="product-grid">
+        <!-- Products will be dynamically inserted here -->
+    </div>
+    <script src="/Naunihal-Singh/activity-7/scripts.js"></script>
+</body>
+</html>
