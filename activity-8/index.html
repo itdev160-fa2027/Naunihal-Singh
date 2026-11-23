@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="en">
+    <head>
+        <meta charset="utf-8">
+        <meta name="viewport" content=" width=device-width, initial-scale=1.0">
+        <title>Activity-8 Quoate of the generator</title> 
+        <meta name="keywords" content="MATC, JSON, API">
+        <link rel="stylesheet" href="/activity-8/styles.css">
+    </head>
+
+    <body>
+        <h1>Activity 8: Quote of the Day </h1>
+        <div class="quote-generator">
+            <div class="controls-section">
+                <button id="getQuoteBtn">Get Quote</button>
+            </div>
+
+            <div id="loading-indicator" class="loading-indicator hidden">
+                <div class="spinner"></div>
+                <span>Loading quote.....</span>
+            </div>
+
+            <div id="error-display" class="error-display hidden">
+                <span class="error-icon">&#9888;</span>
+                <span id="errorMessage"></span>
+                <button id="retryBtn" class="btn small">Retry</button>
+            </div>
+
+            <div id="quoteContainer" class="quote-container">
+                <p class="instruction-text">Click "Get New Quote"</p>
+            </div>
+        </div>
+
+        <script src="/activity-8/script.js"></script>
+    </body>
+</html>
