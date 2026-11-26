@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html lang = en>
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content=" width=device-width, initial-scale=1.0">
+    <meta name="keywords" content="JSON, Object, expense tracker, MATC">
+    <title>Activity-9 : Expense Tracker</title>
+    <link rel="stylesheet" href="/activity-9/styles.css">
+</head>
+<body>
+    <h1>Activity-9: Expense Tracker</h1>
+    <div class="tracker-container">
+        <section class="add-section">
+            <h2>Add an expense</h2>
+            <div class="add-fields">
+                <label for="descriptionInput">Description</label>
+                <input type="text" id="descriptionInput" placeholder="add description" class="form-control">
+            </div>
+            <div class="field">
+                <label for="amountInput">Amount  </label>
+                <input type="number" id="amountInput" placeholder="add amount" class="form-control" step=".01">
+            </div>
+
+            <div class="field">
+                <label for="categoryInput">Category</label>
+                <select id="categoryInput" class="form-control">
+                    <option value="">Choose a category</option>
+                    <option value="food">Food</option>
+                    <option value="transportation">Transportation</option>
+                    <option value="utilities">Utilities</option>
+                    <option value="entertainment">Entertainment</option>
+                </select>
+            </div>
+            <button id="addExpenseBtn">add expense</button>
+             <p id="errorMessage"> </p>
+        </section>
+
+        <section class="list-section">
+            <div class="filter-row">
+                <label for="categoryFilter">Show</label>
+                <select id="categoryFilter" class="form-control">
+                    <option value="">Choose a category</option>
+                    <option value="all">All</option>
+                    <option value="food">Food</option>
+                    <option value="transportation">Transportation</option>
+                    <option value="utilities">Utilities</option>
+                    <option value="entertainment">Entertainment</option>
+                </select>
+            </div>
+            <ul id="expenseList" class="expense-list"></ul>
+            <p id="expenseTotal" class="expense-total"></p>
+        </section>
+    </div>
+    <script src="/activity-9/script.js"></script>
+</body>
+
+
+
+
