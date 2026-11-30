@@ -1,0 +1,185 @@
+body {
+  font-family: "Segoe UI", Tahoma, Geneva, Verdana, sans-serif;
+  margin: 0;
+  padding: 20px;
+  background-color: #f8f9fa;
+  line-height: 1.6;
+}
+
+h1 {
+  text-align: center;
+  color: #333;
+  margin-bottom: 10px;
+}
+
+h2 {
+  margin: 0 0 15px 0;
+  color: #333;
+  font-size: 1.3em;
+}
+
+.tracker-container {
+  max-width: 800px;
+  margin: 0 auto;
+}
+
+.add-section,
+.list-section {
+  background: white;
+  padding: 25px;
+  border-radius: 10px;
+  box-shadow: 0 2px 10px rgba(0, 0, 0, 0.1);
+  margin-bottom: 25px;
+}
+
+.add-fields {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 15px;
+  align-items: flex-end;
+}
+
+.field {
+  display: flex;
+  flex-direction: column;
+  flex: 1;
+  min-width: 150px;
+}
+
+label {
+  font-weight: bold;
+  color: #555;
+  margin-bottom: 5px;
+}
+
+.form-control {
+  padding: 10px 15px;
+  border: 2px solid #ddd;
+  border-radius: 5px;
+  font-size: 16px;
+}
+
+.form-control:focus {
+  outline: none;
+  border-color: #007bff;
+  box-shadow: 0 0 0 3px rgba(0, 123, 255, 0.1);
+}
+
+.add-btn {
+  padding: 10px 20px;
+  background-color: #007bff;
+  color: white;
+  border: none;
+  border-radius: 5px;
+  cursor: pointer;
+  font-size: 16px;
+  transition: background-color 0.3s ease;
+}
+
+.add-btn:hover {
+  background-color: #0056b3;
+}
+
+.error-message {
+  color: #c62828;
+  margin: 10px 0 0 0;
+}
+
+.filter-row {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  margin-bottom: 15px;
+}
+
+.filter-row label {
+  margin-bottom: 0;
+}
+
+.expense-list {
+  list-style: none;
+  padding: 0;
+  margin: 0;
+}
+
+.expense-item {
+  display: flex;
+  align-items: center;
+  gap: 15px;
+  padding: 12px 0;
+  border-bottom: 1px solid #eee;
+}
+
+.expense-description {
+  flex: 1;
+  color: #333;
+}
+
+.expense-category {
+  background-color: #e9ecef;
+  padding: 4px 12px;
+  border-radius: 12px;
+  font-size: 0.85em;
+  color: #666;
+  text-transform: capitalize;
+}
+
+.expense-amount {
+  font-weight: bold;
+  color: #333;
+  min-width: 80px;
+  text-align: right;
+}
+
+.delete-btn {
+  padding: 6px 12px;
+  background-color: #dc3545;
+  color: white;
+  border: none;
+  border-radius: 5px;
+  cursor: pointer;
+  font-size: 14px;
+}
+
+.delete-btn:hover {
+  background-color: #c82333;
+}
+
+.empty-message {
+  padding: 20px 0;
+  text-align: center;
+  color: #666;
+}
+
+.expense-total {
+  text-align: right;
+  font-size: 1.2em;
+  font-weight: bold;
+  color: #333;
+  margin: 15px 0 0 0;
+}
+
+/*To ensure the error message under each field does not move other fields*/
+.add-fields{
+  align-items: flex-start;
+}
+/* add button remains at the bottom*/
+.add-btn{
+  margin-top: auto;
+}
+
+/* Responsive Design */
+@media (max-width: 600px) {
+  body {
+    padding: 10px;
+  }
+
+  .add-fields {
+    flex-direction: column;
+    align-items: stretch;
+  }
+
+  .expense-item {
+    flex-wrap: wrap;
+  }
+}
